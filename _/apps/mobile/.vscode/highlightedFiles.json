@@ -1,0 +1,70 @@
+{
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/newRejectionReasonModal.jsx": {
+    "color": "orange",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/newSurveyReviewModal.jsx": {
+    "color": "red",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/newCurrentEventPickerModal.jsx": {
+    "color": "red",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/newGenerateSurveyFromEventButton.jsx": {
+    "color": "red",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/hooks/newUseCurrentEvents.js": {
+    "color": "red",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/hooks/newUseGenerateSurveyFromEvent.js": {
+    "color": "red",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/PendingSurveySwiper.jsx": {
+    "color": "orange",
+    "badge": "★"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/CreateTab.jsx": {
+    "color": "orange",
+    "badge": "★"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/app/(tabs)/admin.jsx": {
+    "color": "red",
+    "badge": "★"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/hooks/UseCurrentEvents.js": {
+    "color": "orange",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/hooks/UseGenerateSurveyFromEvent.js": {
+    "color": "orange",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/CurrentEventPickerModal.jsx": {
+    "color": "orange",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/GenerateSurveyFromEventButton.jsx": {
+    "color": "orange",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/RejectionReasonModal.jsx": {
+    "color": "orange",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/components/AdminScreen/SurveyReviewModal.jsx": {
+    "color": "orange",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/hooks/useCurrentEvents.js": {
+    "color": "orange",
+    "badge": "■"
+  },
+  "/home/omar/anything/anything/_/apps/mobile/src/hooks/useGenerateSurveyFromEvent.js": {
+    "color": "orange",
+    "badge": "■"
+  }
+}
